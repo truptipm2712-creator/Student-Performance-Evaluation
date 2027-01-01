@@ -38,3 +38,25 @@ To analyse student performance and provide data-driven insights that can help un
 👩‍💻 Author
 
 Trupti More
+📸 Project Screenshots
+
+Dashboard
+
+"Dashboard" (home.png)
+
+Explore Data
+
+"Explore Data" (explore_data.png)
+
+Performance Prediction
+
+"Prediction" (prediction.png)
+
+About Project
+
+"About Project" (about_project.png)
+
+🌐 Live Application
+
+"Click here to open the live project" (https://student-performance-evaluation-c9kujxayyv3sczhhudsapp.streamlit.app/)
+
