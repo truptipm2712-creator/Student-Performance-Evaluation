@@ -11,7 +11,7 @@ st.set_page_config(page_title="Student Performance Evaluation", page_icon="🎓"
 
 @st.cache_data
 def load_data():
-    return pd.read_csv("data/student_performance.csv")
+    return pd.read_csv("student_performance.csv")
 
 @st.cache_resource
 def train_model(data):
